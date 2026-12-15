@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self' 'unsafe-inline' blob:; worker-src 'self' blob:; connect-src 'self' blob:; img-src 'self' data: blob:; frame-src 'self' blob:; media-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#113a33"><meta name="color-scheme" content="dark">
+<meta name="viewer" content="direct-2">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<title>One more photo</title>
+<link rel="icon" href="./favicon.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;color:#fff5e2;background:radial-gradient(ellipse at 24% 35%,#1c5147,#0f362f 76%);font:16px/1.88 -apple-system,'PingFang SC',sans-serif;text-align:center}
+main{padding:40px 23px;width:min(100%,448px);position:relative}
+svg{width:57px;height:52px;color:#ffcc80;fill:none;animation:up 1.4s ease-in-out alternate infinite}
+@keyframes up{to{transform:translateY(-7px)}}
+h1{font:italic 38px/1.2 Baskerville,Georgia,serif;margin:8px 0 25px;letter-spacing:.016em}h1 i{color:#ffcf85}
+p{color:#f3f6ec;margin:0 auto 16px;text-wrap:pretty;max-width:340px;white-space:pre-line}
+progress{-webkit-appearance:none;appearance:none;width:173px;background:#ffffff25;border:0;border-radius:12px;overflow:hidden;height:4px;accent-color:#ffd38a}
+progress::-webkit-progress-bar{background:#ffffff07}progress::-webkit-progress-value{background:#ffcc81;transition:.3s}
+button{border:0;color:#113832;background:#ffd38a;border-radius:40px;padding:12px 28px;font:500 16px/1.4 -apple-system,'PingFang SC',sans-serif;cursor:pointer}
+[hidden]{display:none!important}body.still svg{animation:none}
+@media(prefers-reduced-motion:reduce){svg{animation:none}}
+</style>
+<script src="./unpack.js?v=2" defer></script>
+<script src="./reader.js?v=2" defer></script>
+</head>
+<body>
+<main><svg viewBox="0 0 48 42" aria-hidden="true"><path d="M3 27h42M7 32h34m-26 5h18M12 27a12 12 0 0 1 24 0M24 2v7M4 14l6 4m34-4-6 4M12 5l4 6m20-6-4 6" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" stroke-width="1.8"/></svg><h1>One more <i>photo</i></h1>
+<p id="caption" role="status">正在打开这份礼物…</p>
+<progress id="gauge" max="100" value="6"></progress>
+<button type="button" id="again" hidden>再试一次</button>
+<noscript>请在打开了 JavaScript 的浏览器里查看。</noscript>
+</main></body></html>
